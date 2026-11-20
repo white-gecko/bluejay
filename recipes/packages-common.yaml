@@ -35,6 +35,7 @@ install:
 
     # system
     - gparted
+    - tlp
 
     # network
     - NetworkManager-openconnect-gnome
