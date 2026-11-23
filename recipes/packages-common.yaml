@@ -68,6 +68,7 @@ install:
     - rsync
     - tmux
     - yt-dlp
+    - yq
 
     # development
     - android-tools
