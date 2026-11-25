@@ -10,7 +10,6 @@ configurations:
       - app.drey.Dialect
       - app.drey.Warp
       - com.belmoussaoui.Decoder
-      - com.github.johnfactotum.Foliate
       - com.github.tchx84.Flatseal
       - com.mattjakeman.ExtensionManager
       - com.transmissionbt.Transmission

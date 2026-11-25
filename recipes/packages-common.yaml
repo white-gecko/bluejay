@@ -79,6 +79,7 @@ install:
     - eog         # Image Viewer
     - eog-plugins
     - file-roller-nautilus
+    - foliate     # eBook Reader
     - gnome-sound-recorder
     - gnome-text-editor
     - papers      # PDF Reader
