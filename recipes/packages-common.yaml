@@ -53,6 +53,36 @@ install:
     - gnome-shell-extension-gsconnect
     - gnome-shell-extension-user-theme
 
+    # desktop
+    - calibre
+    - calls
+    - chromium
+    - diffpdf
+    - eog
+    - eog-plugins
+    - file-roller-nautilus
+    - gnome-sound-recorder
+    - gnome-text-editor
+    - gpsbabel
+    - hunspell-de
+    - hunspell-en
+    - keepassxc
+    - langpacks-de
+    - langpacks-en
+    - libreoffice
+    - ocrmypdf
+    - papers
+    - pdftk-java
+    - qcad
+    - simple-scan
+    - snapshot
+    - tesseract-langpack-deu
+    - tesseract-langpack-frk
+    - tesseract-osd
+    - tesseract-script-fraktur
+    - waydroid
+    - xournal
+
     # fonts
     - open-sans-fonts
 
@@ -105,36 +135,6 @@ install:
     - libxdo-devel
     - openssl-devel
     - webkit2gtk4.1-devel
-
-    # desktop
-    - calibre
-    - calls
-    - chromium
-    - diffpdf
-    - eog
-    - eog-plugins
-    - file-roller-nautilus
-    - gnome-sound-recorder
-    - gnome-text-editor
-    - gpsbabel
-    - hunspell-de
-    - hunspell-en
-    - keepassxc
-    - langpacks-de
-    - langpacks-en
-    - libreoffice
-    - ocrmypdf
-    - papers
-    - pdftk-java
-    - qcad
-    - simple-scan
-    - snapshot
-    - tesseract-langpack-deu
-    - tesseract-langpack-frk
-    - tesseract-osd
-    - tesseract-script-fraktur
-    - waydroid
-    - xournal
 
     # games
     - hedgewars
