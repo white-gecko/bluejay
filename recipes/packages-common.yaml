@@ -75,15 +75,15 @@ install:
     - xournal
 
     # desktop, gnome specific
-    - calls
-    - eog
+    - calls       # VoIP Application
+    - eog         # Image Viewer
     - eog-plugins
     - file-roller-nautilus
     - gnome-sound-recorder
     - gnome-text-editor
-    - papers
+    - papers      # PDF Reader
     - simple-scan
-    - snapshot
+    - snapshot    # Camera Application
 
     # fonts
     - open-sans-fonts
