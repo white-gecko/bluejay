@@ -55,14 +55,8 @@ install:
 
     # desktop
     - calibre
-    - calls
     - chromium
     - diffpdf
-    - eog
-    - eog-plugins
-    - file-roller-nautilus
-    - gnome-sound-recorder
-    - gnome-text-editor
     - gpsbabel
     - hunspell-de
     - hunspell-en
@@ -71,17 +65,25 @@ install:
     - langpacks-en
     - libreoffice
     - ocrmypdf
-    - papers
     - pdftk-java
     - qcad
-    - simple-scan
-    - snapshot
     - tesseract-langpack-deu
     - tesseract-langpack-frk
     - tesseract-osd
     - tesseract-script-fraktur
     - waydroid
     - xournal
+
+    # desktop, gnome specific
+    - calls
+    - eog
+    - eog-plugins
+    - file-roller-nautilus
+    - gnome-sound-recorder
+    - gnome-text-editor
+    - papers
+    - simple-scan
+    - snapshot
 
     # fonts
     - open-sans-fonts
