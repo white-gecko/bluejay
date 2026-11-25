@@ -11,7 +11,6 @@ configurations:
       - app.drey.Warp
       - com.belmoussaoui.Decoder
       - com.github.johnfactotum.Foliate
-      - com.github.rafostar.Clapper
       - com.github.tchx84.Flatseal
       - com.mattjakeman.ExtensionManager
       - com.transmissionbt.Transmission
