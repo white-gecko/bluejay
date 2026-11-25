@@ -83,6 +83,7 @@ install:
     - gnome-text-editor
     - papers      # PDF Reader
     - simple-scan
+    - showtime    # Video Player
     - snapshot    # Camera Application
 
     # fonts
