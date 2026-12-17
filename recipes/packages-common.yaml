@@ -134,6 +134,7 @@ install:
     - rustup
     - sqlite
     - sqlitebrowser
+    - toolbox
 
     # development: tauri
     - libappindicator-gtk3-devel
