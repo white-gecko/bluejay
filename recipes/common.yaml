@@ -3,7 +3,6 @@ modules:
     scripts:
       - install-gnome-extension-resource-monitor.sh
 
-
   - type: fonts
     fonts:
       nerd-fonts:
