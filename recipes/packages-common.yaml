@@ -79,12 +79,11 @@ install:
 
     # desktop, gnome specific
     - calls       # VoIP Application
-    - eog         # Image Viewer
-    - eog-plugins
     - file-roller-nautilus
     - foliate     # eBook Reader
     - gnome-sound-recorder
     - gnome-text-editor
+    - loupe       # Image viewer
     - papers      # PDF Reader
     - simple-scan
     - showtime    # Video Player
