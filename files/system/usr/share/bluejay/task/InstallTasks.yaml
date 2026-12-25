@@ -30,7 +30,8 @@ tasks:
           oven-sh/bun/bun \
           talosctl \
           topgrade \
-          trash-cli
+          trash-cli \
+          typst
 
   upkgs:pipx:
     desc: Install pipx packages
