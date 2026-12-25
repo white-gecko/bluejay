@@ -19,18 +19,18 @@ tasks:
     cmds:
       - |
         brew install \
-          ncspot \
-          minikube \
-          kubernetes-cli \
-          openshift-cli \
-          talosctl \
-          languagetool \
-          topgrade \
-          eza \
-          dysk \
-          trash-cli \
           bat \
-          oven-sh/bun/bun
+          dysk \
+          eza \
+          kubernetes-cli \
+          languagetool \
+          minikube \
+          ncspot \
+          openshift-cli \
+          oven-sh/bun/bun \
+          talosctl \
+          topgrade \
+          trash-cli
 
   upkgs:pipx:
     desc: Install pipx packages
