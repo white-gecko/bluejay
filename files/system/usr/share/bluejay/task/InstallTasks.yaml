@@ -25,7 +25,6 @@ tasks:
           openshift-cli \
           talosctl \
           languagetool \
-          fasttext \
           topgrade \
           eza \
           dysk \

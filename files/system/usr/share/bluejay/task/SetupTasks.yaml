@@ -40,8 +40,6 @@ tasks:
         ignore_error: true
       - task: printers
         ignore_error: true
-      - task: languagetool
-        ignore_error: true
       - task: fisher
         ignore_error: true
 
@@ -93,22 +91,6 @@ tasks:
       This might breakt at some time: https://github.com/OpenPrinting/cups-sharing/issues/4"
     cmds:
       - lpadmin -p Cups-PDF -D "Print to a PDF file" -v cups-pdf:/ -m CUPS-PDF_noopt.ppd -E
-
-  languagetool:
-    desc: Setup languagetool and fasttext
-    summary: |
-      Get the fasttext model and configure languagetool to use the fasttext model and binary
-    prompt: Setup languagetool?
-    cmds:
-      - task: fasttext
-      - |
-        echo "fasttextModel=/home/linuxbrew/.linuxbrew/opt/fasttext/models/lid.176.bin" >> /home/linuxbrew/.linuxbrew/etc/languagetool/server.properties
-        echo "fasttextBinary=/home/linuxbrew/.linuxbrew/bin/fasttext" >> /home/linuxbrew/.linuxbrew/etc/languagetool/server.properties
-
-  fasttext:
-    desc: Download the model
-    cmds:
-      - curl -L --create-dirs -O --output-dir /home/linuxbrew/.linuxbrew/opt/fasttext/models https://dl.fbaipublicfiles.com/fasttext/supervised-models/lid.176.bin
 
   fisher:
     desc: Install fischer, fish plugin manager
