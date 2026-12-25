@@ -17,4 +17,4 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Check extension availability
-        run: bash test/check-extensions.sh files/system/usr/share/bluejay/task/InstallTasks.yaml
+        run: bash test/check-codium-extensions.sh files/system/usr/share/bluejay/task/InstallTasks.yaml
