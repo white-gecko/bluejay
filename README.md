@@ -20,7 +20,7 @@ After setup, it is recommended you update this README to describe your custom im
 
 ## Installation
 
-> **Warning**  
+> **Warning**
 > [This is an experimental feature](https://www.fedoraproject.org/wiki/Changes/OstreeNativeContainerStable), try at your own discretion.
 
 To rebase an existing atomic Fedora installation to the latest build:
@@ -60,13 +60,17 @@ cosign verify --key cosign.pub ghcr.io/white-gecko/bluejay
 
 There is the `utask` command, just like `ujust`, but with [task](https://taskfile.dev/).
 
-To setup and init the whoel system run:
+> You have to prepare some stick or directory, that you have to make available to the init process, that contains your kee-config usable keepass file.
 
-You have to prepare some stock or directory, that you have to make available to the init process, that contains your kee-config usable keepass file.
+To setup and init the whole system run:
 
 ```
 utask init
 ```
+
+### Setup Languagetool
+
+Check out: https://dev.languagetool.org/http-server
 
 ### Test in virt-manager qemu
 
