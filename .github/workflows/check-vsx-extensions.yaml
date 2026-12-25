@@ -1,4 +1,4 @@
-name: Check Open VSX extensions
+name: Check upkgs
 
 on:
   schedule:
@@ -16,5 +16,8 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v6
 
-      - name: Check extension availability
+      - name: Check Open VSX extensions availability
         run: bash test/check-codium-extensions.sh files/system/usr/share/bluejay/task/InstallTasks.yaml
+
+      - name: Check homebrew package availability
+        run: bash test/check-brew-packages.sh files/system/usr/share/bluejay/task/InstallTasks.yaml
