@@ -1,0 +1,20 @@
+name: Check Open VSX extensions
+
+on:
+  schedule:
+    - cron: "00 06 * * 2" # build at 06:00 UTC every Tuesday
+                          # (20 minutes after last ublue images start building)
+  push:
+    paths-ignore: # don't rebuild if only documentation has changed
+      - "**.md"
+      - "Taskfile.yaml"
+
+jobs:
+  check-extensions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Check extension availability
+        run: bash test/check-extensions.sh files/system/usr/share/bluejay/task/InstallTasks.yaml
