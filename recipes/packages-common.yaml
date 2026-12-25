@@ -33,6 +33,9 @@ install:
     - git-credential-libsecret
     - curl
 
+    # doundation: dependency for init script
+    - gum
+
     # Printer, see also /etc/cups/cups-pdf.conf and printers.conf
     - cups-pdf
 
