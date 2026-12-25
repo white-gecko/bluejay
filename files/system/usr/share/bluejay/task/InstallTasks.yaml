@@ -58,7 +58,6 @@ tasks:
         codium --install-extension zazuko.vscode-rdf-sketch
         codium --install-extension efoerster.texlab
         codium --install-extension charliermarsh.ruff
-        codium --install-extension continue.continue
         codium --install-extension helm-ls.helm-ls
         codium --install-extension ms-kubernetes-tools.vscode-kubernetes-tools
         codium --install-extension ms-toolsai.jupyter
