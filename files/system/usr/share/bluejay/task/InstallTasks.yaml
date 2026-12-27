@@ -66,6 +66,7 @@ tasks:
         codium --install-extension ms-toolsai.jupyter-renderers
         codium --install-extension ms-toolsai.vscode-jupyter-cell-tags
         codium --install-extension ms-toolsai.vscode-jupyter-slideshow
+        codium --install-extension myriad-dreamin.tinymist
         codium --install-extension redhat.java
         codium --install-extension redhat.vscode-openshift-connector
         codium --install-extension redhat.vscode-redhat-account
