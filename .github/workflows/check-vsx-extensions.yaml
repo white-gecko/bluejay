@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Check Open VSX extensions availability
         run: bash test/check-codium-extensions.sh files/system/usr/share/bluejay/task/InstallTasks.yaml
